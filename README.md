@@ -1,56 +1,43 @@
 # Hello, I'm Becky 👋
 
 <div id="header" align="center">
-<img src="https://github.com/Becky04/Becky04/blob/d16a718a8111d058223a8da6908637ce696a8669/360_F_314066785_uAOxjZqdroS7cliA0AXdpkDMx2HcCpUw.jpg" width = 250/>
+<img src="https://github.com/Becky04/Becky04/blob/d16a718a8111d058223a8da6908637ce696a8669/360_F_314066785_uAOxjZqdroS7cliA0AXdpkDMx2HcCpUw.jpg" width="250"/>
 </div>
 
-## ✨ Welcome ✨ to my GitHub profile
+## ✨ Welcome to my GitHub profile ✨
 
-### :woman_technologist: About Me :
+### 👩‍💻 About Me
 
-- 🌱 I’m currently learning Software Engineering at ALX Africa
-- 🌱 I’m currently working on improving my coding skills 
-- 👯 I’m looking to collaborate on all sort of problem solving projects 
-- 💬 Ask me about anything and I will be glad to help if I can
+- 💻 Full-stack developer building financial and productivity applications with TypeScript, React, and Node.js
+- 📊 Reconciliation Officer in fintech, working daily with financial transaction data and payment systems
+- 🌱 Self-taught engineer — always learning through building real, working projects
+- 👯 Looking to collaborate on problem-solving projects, especially in fintech and data-driven applications
+- 💬 Ask me about anything — happy to help if I can
 
+### 🛠️ Languages and Tools
 
-### :hammer_and_wrench: Languages and Tools :
 <div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" title="Next.js" alt="Next.js" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" title="Express" alt="Express" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
 </div>
 
-### Contact 
-- [Twitter](https://twitter.com/isijola_rebecca/)
-- [G-mail](mailto:temmyisijola@gmail.com)
+### 🚀 Featured Projects
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Becky04&layout=compact)](https://github.com/Becky04/github-readme-stats)
+- **[JobTrack](https://github.com/Becky04/JobTrack)** — Full-stack job application tracker with authentication, status tracking, and a responsive dashboard, built with Next.js, Prisma, and PostgreSQL.
+- **[havenTrust](https://github.com/Becky04/HavenTrust---Banking-App)** — Unified banking aggregator simulating multi-account management and transfers, built with TypeScript, React, Node.js, Express, and Appwrite, integrating the Mono API.
+- **[NewsLens](https://github.com/Becky04/NewsLens)** — AI-powered news analysis platform surfacing sentiment and political framing, built with Next.js, TypeScript, and Supabase.
+- **[Briefly](https://github.com/Becky04/Briefly)** — AI text summarizer that turns long text into concise, structured summaries.
 
-<!--
+### 📫 Contact
 
-![Becky04's GitHub stats](https://github-readme-stats.vercel.app/api?username=Becky04&show_icons=true&theme=codeSTACKr)
-
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/hqU2KkjW5bE2v2Z7Q2/giphy.gif" width="100"/>
-</div>
-gh0RRgkTXedvF0pDc0/giphy
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/Q8xuJjjxQHHJdHn7gJ/giphy.gif" width="100"/>
-</div>
-
-**Becky04/Becky04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Email: [temmyisijola@gmail.com](mailto:temmyisijola@gmail.com)
+- Phone: 0706 276 5165
