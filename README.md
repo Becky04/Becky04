@@ -40,4 +40,5 @@
 ### 📫 Contact
 
 - Email: [temmyisijola@gmail.com](mailto:temmyisijola@gmail.com)
-- Phone: 0706 276 5165
+- Phone: [+234 706 276 5165](tel:+2347062765165)
+- WhatsApp: [+234 818 931 9188](https://wa.me)
